@@ -6,13 +6,24 @@ crdroid 7.1启动器扩展
 
 ## 这是什么？
 
-此模块旨在为crDroid启动器（基于launcher3）增加更多功能。
+此模块旨在为crDroid启动器（基于launcher3）增加更多功能。已在crdroid7.1版本上测试。
 
 ## 功能
 
 * 移除应用抽屉，将所有应用都放在桌面上
-* 文件夹半透明毛玻璃效果
+* 文件夹半透明毛玻璃效果（需要root权限）
 * Dock栏自定义（图标数量和隐藏Dock栏）
+
+![base.jpg](./pics/base.jpg)
+
+![docksettings.jpg](./pics/docksettings.jpg)
+
+![glass.jpg](./pics/glass.jpg)
+
+![nodock.jpg](./pics/nodock.jpg)
+
+![settings.jpg](./pics/settings.jpg)
+
 
 ## 如何使用？
 

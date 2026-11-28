@@ -6,13 +6,35 @@ crdroid 7.1 launcher extension
 
 ## What's This?
 
-This module is intend to add more features for crDroid Home launcher(base on launcher3) .
+This module is intend to add more features for crDroid Home launcher (base on launcher3). Tested on the crDroid 7.1.
 
 ## Features
 
 * Remove app drawers and put all apps on the desktop
-* Folders translucent frosted glass
+* Folders translucent frosted glass(need Root)
 * Customization of dock (the count of dock apps and hide dock）
+
+
+
+!\[base.jpg](./pics/base.jpg)
+
+
+
+!\[docksettings.jpg](./pics/docksettings.jpg)
+
+
+
+!\[glass.jpg](./pics/glass.jpg)
+
+
+
+!\[nodock.jpg](./pics/nodock.jpg)
+
+
+
+!\[settings.jpg](./pics/settings.jpg)
+
+
 
 ## How to use?
 
