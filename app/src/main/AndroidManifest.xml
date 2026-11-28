@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.crdroidhome71extension">
+
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="Extened your crDroid Home on crDroid7.1" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+        <meta-data android:name="xposedscope" android:value="com.android.launcher3" />
+        <activity   android:name=".DesktopSettingsActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:label="桌面设置" />
+        <activity
+            android:name=".DesktopBlurSettingsActivity"
+            android:label="桌面模糊"
+            android:exported="false" />
+        <activity
+            android:name=".IconSettingActivity"
+            android:label="桌面图标"
+            android:exported="false" />
+        <provider
+            android:name=".ConfigProvider"
+            android:authorities="com.phbz.crdroidhome71extension.blurconfig"
+            android:exported="true"
+            android:grantUriPermissions="false" />
+    </application>
+
+</manifest>

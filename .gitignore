@@ -1,0 +1,41 @@
+# ============ 构建产物 ============
+build/
+app/build/
+*/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ============ Gradle / IDE 本地 ============
+.gradle/
+.idea/
+*.iml
+*.ipr
+*.iws
+local.properties
+
+# ============ 签名相关（重中之重）============
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+signing.properties
+
+# ============ 混淆 / 映射 / 日志 ============
+app/release/
+app/debug/
+release/
+debug/
+*.log
+mapping.txt
+seeds.txt
+usage.txt
+resources.txt
+
+# ============ 系统杂项 ============
+.DS_Store
+Thumbs.db
+*.swp

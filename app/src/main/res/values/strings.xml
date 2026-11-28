@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">crDroidHome71Extension</string>
+    <string name="about_title">关于</string>
+    <string name="about_version_format">版本 %1$s</string>
+    <string name="about_author_format">作者 %1$s</string>
+    <string name="about_author_name">phbz</string>
+    <string name="about_license_html">此应用遵守 MIT 许可证。&lt;br&gt;&lt;a href="%1$s"&gt;查看 MIT 许可证全文&lt;/a&gt;</string>
+    <string name="about_unavailable">无法读取应用信息</string>
+</resources>

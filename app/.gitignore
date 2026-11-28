@@ -1,0 +1,12 @@
+# 模块构建产物
+/build
+/release
+/debug
+
+# 签名文件万一被放进 app/ 也挡住
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
