@@ -16,23 +16,23 @@ This module is intend to add more features for crDroid Home launcher (base on la
 
 
 
-!\[base.jpg](./pics/base.jpg)
+![base.jpg](./pics/base.jpg)
 
 
 
-!\[docksettings.jpg](./pics/docksettings.jpg)
+![docksettings.jpg](./pics/docksettings.jpg)
 
 
 
-!\[glass.jpg](./pics/glass.jpg)
+![glass.jpg](./pics/glass.jpg)
 
 
 
-!\[nodock.jpg](./pics/nodock.jpg)
+![nodock.jpg](./pics/nodock.jpg)
 
 
 
-!\[settings.jpg](./pics/settings.jpg)
+![settings.jpg](./pics/settings.jpg)
 
 
 
